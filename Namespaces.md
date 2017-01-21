@@ -24,17 +24,6 @@ PHP Namespaces have been utilized in order to further structure the code base. T
 
 ### Usage
 
-**Controller** _(base class)_: `/Application/MVC/Controllers/Controller.php`
-
-```php
-<?php
-    namespace Application\MVC\Controllers;
-
-    class Controller {
-        ...
-    }
-```
-
 **HomeController** _(derived class)_: `/Application/MVC/Controllers/HomeController.php`
 
 ```php
