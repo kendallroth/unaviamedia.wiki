@@ -41,6 +41,9 @@ PHP Namespaces have been utilized in order to further structure the code base. T
 <?php
     namespace Application\MVC\Controllers;
 
+    //Use the required namespaced file
+    use Application\MVC\Controllers\Controller;
+
     class HomeController extends Controller {
         ...
     }
