@@ -35,19 +35,25 @@ PHP Namespaces have been utilized in order to further structure the code base. T
     }
 ```
 
-**HomeController** _(base class)_: `/Application/MVC/Controllers/HomeController.php`
+**HomeController** _(derived class)_: `/Application/MVC/Controllers/HomeController.php`
 
 ```php
 <?php
     namespace Application\MVC\Controllers;
 
-    //Use a specific namespaced class
+    //Import a namespaced class
     use Application\MVC\Controllers\Controller;
-    //Give an alias to a namespace
+    //Import a namespace
     use Application\Responses;
+    //Import a namespaced class with alias
+    use Application\Utiltites\Database as DB;
 
     class HomeController extends Controller {
         ...
-        $response = new Responses\MessageResponse(...);
+        //Use aliased class directly
+        $dataset = DB::query(...);
+        //Use namespace to chose class
+        $response = new Responses\MessageResponse(...);        
+        ...
     }
 ```
