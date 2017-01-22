@@ -1,3 +1,3 @@
 - Structure
-  - [MVC](../MVC-Pattern)
+  - [MVC](../wiki/MVC-Pattern)
   - Namespace
