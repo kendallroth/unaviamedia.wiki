@@ -1,3 +1,3 @@
 - Structure
   - [MVC](../wiki/MVC-Pattern)
-  - Namespace
+  - [Namespaces](../wiki/Namespaces)
