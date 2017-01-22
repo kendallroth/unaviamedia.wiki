@@ -1,3 +1,4 @@
 - Structure
   - [MVC](../wiki/MVC-Pattern)
   - [Namespaces](../wiki/Namespaces)
+  - [Autoloader](../wiki/Autoloader)
