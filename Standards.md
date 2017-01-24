@@ -11,6 +11,9 @@ FROM posts AS p
 WHERE p.published = 1;
 ```
 
+- Column names receive double quotations, values receive single quotations
+- Alias prefixes should be used for all column names whenever they are necessary
+
 ## PHP
 
 ```php
@@ -22,3 +25,5 @@ for ( $i = 0; $i < MAX; $i++ ) {
     //Execute
 }
 ```
+
+- `If` statements should have a space inside the logic check parentheses
