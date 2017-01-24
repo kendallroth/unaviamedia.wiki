@@ -7,7 +7,7 @@ The following guidelines outline the development standards for this project:
 SELECT p.id, p.title, p.description, c.categoryName
 FROM posts AS p
     INNER JOIN categories AS c
-    ON p.categoryId = c.id
+        ON p.categoryId = c.id
 WHERE p.published = 1;
 ```
 
