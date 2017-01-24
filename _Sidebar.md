@@ -2,3 +2,4 @@
   - [MVC](../wiki/MVC-Pattern)
   - [Namespaces](../wiki/Namespaces)
   - [Autoloader](../wiki/Autoloader)
+- [Standards](../wiki/Standards)
